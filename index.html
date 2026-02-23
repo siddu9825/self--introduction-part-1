@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaya Siddharth - Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(120deg, #bdcde1, #00d4ff);
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 30px;
+            animation: fadeInDown 1s ease-in-out;
+        }
+
+        img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid white;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        nav {
+            margin: 20px 0;
+        }
+
+        nav button {
+            background: white;
+            color: #040d19;
+            border: none;
+            padding: 12px 25px;
+            margin: 8px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        nav button:hover {
+            background: #ff7eb3;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        section {
+            padding: 50px 20px;
+            display: none;
+            animation: fadeInUp 1s ease-in-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        footer {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 14px;
+        }
+
+        a {
+            color: yellow;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Jaya Siddharth</h1>
+        <p>Email: siddharthsiddharth279@gmail.com</p>
+        <p>Skills: Java, HTML, CSS, MySQL (Basic), Leadership</p>
+    </header>
+
+    <nav>
+        <button onclick="showSection('about')">About Me</button>
+        <button onclick="showSection('hobbies')">Hobbies</button>
+        <button onclick="showSection('education')">Education</button>
+        <button
+            onclick="window.open('https://www.linkedin.com/in/jaya-siddharth-boya-986882294/', '_blank')">LinkedIn</button>
+        <button onclick="window.open('https://leetcode.com/u/siddharth9133/')">leetcode</button>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a passionate learner with strong skills in Java, HTML, CSS, and MySQL basics. I love taking leadership
+            roles and improving myself every day. My goal is to become a full-stack developer and work on impactful
+            projects.</p>
+    </section>
+
+    <section id="hobbies">
+        <h2>Hobbies</h2>
+        <p>I enjoy playing cricket, football, and chess. My favorite hobby is reading books like <i>The Money Mind</i>
+            and <i>The Second Person in Your Life with Your Dreams</i>.</p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <p>Currently pursuing studies with a focus on software development and leadership skills.</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Jaya Siddharth | Portfolio
+    </footer>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('section').forEach(sec => sec.style.display = 'none');
+            document.getElementById(id).style.display = 'block';
+        }
+    </script>
+
+</body>
+
+</html>

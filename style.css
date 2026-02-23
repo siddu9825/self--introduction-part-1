@@ -1,0 +1,85 @@
+/* ---------- Basic reset & container ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root{
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#64748482;
+  --muted:#6b7280;
+  --accent-2:#ff9800;
+}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: var(--bg);
+  color: #111827;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.container{ max-width:1100px; margin:0 auto; padding:24px; }
+
+/* ---------- Header ---------- */
+.site-header{
+  background: linear-gradient(90deg,var(--accent), #005fa3);
+  color:#fff;
+  padding:12px 0;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.08);
+}
+.header-inner{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.logo{ font-size:20px; font-weight:700; letter-spacing:0.2px; }
+nav a{ color:#fff; text-decoration:none; margin-left:12px; font-weight:600; }
+.nav-link{ opacity:0.95; padding:6px 8px; border-radius:6px; transition:all .18s; }
+.nav-link:hover{ background: rgba(255,255,255,0.08); }
+
+/* button styles */
+.btn{ background:var(--accent-2); color:white; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:700; display:inline-block; transition:transform .15s ease, box-shadow .15s ease; }
+.btn:hover{ transform:translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
+.btn-outline{ background:transparent; border:2px solid rgba(255,255,255,0.12); color:#fff; padding:8px 12px; }
+
+/* ---------- Hero ---------- */
+.hero{ display:flex; gap:28px; align-items:center; justify-content:center; margin:40px 0 20px; flex-wrap:wrap; }
+.card{ background:var(--card); border-radius:12px; padding:18px; box-shadow: 0 6px 20px rgba(15,23,42,0.06); }
+.profile{ width:170px; height:170px; object-fit:cover; border-radius:50%; border:6px solid #fff; display:block; margin:auto; box-shadow:0 10px 30px rgba(2,6,23,0.08); }
+.hero-right{ max-width:620px; text-align:left; }
+.hero-right h2{ font-size:26px; margin-bottom:8px; }
+.hero-right .accent{ color:var(--accent); }
+.lead{ color:var(--muted); margin:12px 0 18px; font-size:15px; }
+.hero-ctas{ display:flex; gap:12px; flex-wrap:wrap; margin-bottom:12px; }
+
+/* skill chips */
+.skill-chips{ list-style:none; display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+.skill-chips li{ background:#eef2ff; color:var(--accent); padding:8px 10px; border-radius:999px; font-weight:700; font-size:13px; }
+
+/* projects */
+.projects{ margin-top:18px; padding:24px; text-align:center; }
+
+/* ---------- About page grid ---------- */
+.about-grid{ display:grid; grid-template-columns: 320px 1fr; gap:28px; align-items:start; }
+.profile-large{ width:100%; border-radius:12px; object-fit:cover; box-shadow:0 20px 40px rgba(2,6,23,0.06); }
+.about-content h2{ color:var(--accent); margin-bottom:10px; }
+.list{ list-style: none; margin-top:8px; }
+.list li{ background:#f3f4f6; padding:8px 12px; border-radius:8px; display:inline-block; margin:6px 6px 6px 0; color:#374151; }
+
+/* contact card */
+.contact-card{ margin-top:18px; padding:16px; border-radius:10px; background:#fff9f2; border:1px solid #fff0e0; }
+
+/* small footer */
+.site-footer{ margin-top:28px; padding:18px 0; background:#fff; border-top:1px solid #e6eef9; }
+.footer-inner{ display:flex; justify-content:space-between; gap:12px; align-items:center; }
+
+/* ---------- Animations ---------- */
+.fade-in-up{ opacity:0; transform: translateY(18px); animation:fadeUp .6s forwards; }
+.delay-1{ animation-delay:.12s; } .delay-2{ animation-delay:.26s; } .delay-3{ animation-delay:.4s; }
+@keyframes fadeUp {
+  to{ opacity:1; transform:translateY(0); }
+}
+
+/* subtle floating for profile on hover */
+.profile:hover{ transform: translateY(-6px) rotate(-0.6deg); transition: transform .35s ease; }
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .about-grid{ grid-template-columns: 1fr; }
+  .hero{ flex-direction:column-reverse; text-align:center; }
+  .hero-right{ text-align:center; }
+  .header-inner{ flex-direction:column; gap:8px; }
+  .footer-inner{ flex-direction:column; gap:8px; }
+}
